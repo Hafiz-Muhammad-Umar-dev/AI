@@ -6,7 +6,7 @@ import { useEffect, useState } from "react";
 import { Icon } from "./Icon";
 
 const slides = [
-  { eyebrow: "Pakistani Womenswear • UAE", title: "IMPRESSION", tagline: "Elegance in Every Thread.", text: "Discover graceful styles for everyday moments and special occasions.", cta: "Shop the Collection", href: "/#shop" },
+  { eyebrow: "Pakistani Womenswear • UAE", title: "Impression", tagline: "Elegance in Every Thread.", text: "Discover graceful styles for everyday moments and special occasions.", cta: "Shop the Collection", href: "/#shop" },
   { eyebrow: "Festive & Eid Edit", title: "Embroidered Elegance", tagline: "Crafted for every celebration.", text: "Chiffon, raw silk and organza — finished with intricate zari and thread work.", cta: "Shop New Arrivals", href: "/new-arrivals" },
   { eyebrow: "Delivered Across the UAE", title: "100% Real Brands", tagline: "Every outfit with its original tag.", text: "Cash on delivery available across all Emirates.", cta: "Our Promise", href: "/our-story" },
 ];

@@ -88,7 +88,7 @@ export function CheckoutView() {
                   <select value={f.emirate} onChange={set("emirate")}>{emirates.map((e) => <option key={e}>{e}</option>)}</select>
                 </label>
               </div>
-              <label>Street Address &amp; Building / Villa<input required value={f.address} onChange={set("address")} placeholder="Al Rawda 3, Street 12, Villa 24" autoComplete="street-address" /></label>
+              <label>Street Address &amp; Building / Villa<input required value={f.address} onChange={set("address")} placeholder="" autoComplete="street-address" /></label>
               <label>Delivery Notes (Optional)<textarea rows={3} value={f.notes} onChange={set("notes")} placeholder="Please call before delivery" /></label>
             </div>
           </section>

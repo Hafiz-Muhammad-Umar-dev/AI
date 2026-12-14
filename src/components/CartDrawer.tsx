@@ -44,11 +44,11 @@ export function CartDrawer() {
         ) : (
           <>
             <div className="drawer__body">
-              <div className={`ship-meter${unlocked ? " is-done" : ""}`}>
+              {/* <div className={`ship-meter${unlocked ? " is-done" : ""}`}>
                 <strong>{unlocked ? "You've unlocked Free UAE Delivery!" : `Add ${aed(FREE_DELIVERY_THRESHOLD - subtotal)} more for Free UAE Delivery`}</strong>
                 <div className="ship-meter__bar"><span style={{ width: `${progress}%` }} /></div>
                 <small>{aed(Math.min(subtotal, FREE_DELIVERY_THRESHOLD))} / {aed(FREE_DELIVERY_THRESHOLD)}</small>
-              </div>
+              </div> */}
               <ul className="cart-lines">
                 {cart.map((l) => {
                   const p = getProduct(l.slug);

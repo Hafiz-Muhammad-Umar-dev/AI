@@ -5,7 +5,7 @@ import { useMemo, useState, useEffect } from "react";
 import { ProductCard } from "./ProductCard";
 import { categories, products as staticProducts, searchProducts, seasons, sortOptions, type Product } from "@/lib/data";
 
-export function ShopSection({ onlyNew = false, title = "Shop the IMPRESSION Edit", subtitle = "Search, filter and discover your next favourite look" }: { onlyNew?: boolean; title?: string; subtitle?: string }) {
+export function ShopSection({ onlyNew = false, title = "", subtitle = "Search, filter and discover your next favourite look" }: { onlyNew?: boolean; title?: string; subtitle?: string }) {
   const sp = useSearchParams();
   const [q, setQ] = useState(sp.get("q") ?? "");
   const [category, setCategory] = useState(sp.get("category") ?? "all");

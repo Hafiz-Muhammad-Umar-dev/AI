@@ -35,7 +35,7 @@ export function AdminShell({ children }: { children: ReactNode }) {
     <>
       <aside className="admin-sidebar">
         <div className="admin-logo">
-          <span>IMPRESSION</span>
+          <span>ImpressionFaishon</span>
           <span style={{ fontSize: 11, background: "#c3a56b", color: "#1c1b19", padding: "2px 6px", borderRadius: 4, fontWeight: 700 }}>ADMIN</span>
         </div>
         <nav className="admin-nav">
