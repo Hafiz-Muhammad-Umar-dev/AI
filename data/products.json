@@ -1,0 +1,195 @@
+[
+  {
+    "slug": "emerald-grace",
+    "name": "Emerald Grace",
+    "label": "Khaadi",
+    "line": "2-Piece Suits",
+    "subtitle": "Printed Lawn & Cotton",
+    "category": "Ready to Wear",
+    "seasons": [
+      "Summer",
+      "Spring",
+      "Monsoon"
+    ],
+    "tags": [
+      "lawn",
+      "cotton",
+      "casual",
+      "eid",
+      "stitched",
+      "unstitched",
+      "under aed 100"
+    ],
+    "price": 75,
+    "badge": "New Arrival",
+    "image": "/images/p-emerald-grace.jpg",
+    "gallery": [
+      "/images/p-emerald-grace.jpg"
+    ],
+    "details": [
+      {
+        "k": "Fabric",
+        "v": "Soft printed lawn shirt with cotton trouser"
+      },
+      {
+        "k": "Detail",
+        "v": "Delicate floral print with embroidered neckline"
+      },
+      {
+        "k": "Fit",
+        "v": "Regular relaxed traditional fit"
+      },
+      {
+        "k": "Delivery",
+        "v": "1–2 Days across UAE (Free delivery on orders over AED 200)"
+      }
+    ],
+    "order": 4,
+    "sales": 60
+  },
+  {
+    "slug": "royal-blue-elegance",
+    "name": "Royal Blue Elegance",
+    "label": "Maria.B.",
+    "line": "3-Piece Suits",
+    "subtitle": "Embroidered Chiffon & Raw Silk",
+    "category": "Formal Wear",
+    "seasons": [
+      "Winter",
+      "Autumn"
+    ],
+    "tags": [
+      "chiffon",
+      "silk",
+      "formal",
+      "wedding",
+      "eid",
+      "festive",
+      "luxury pret",
+      "stitched",
+      "unstitched"
+    ],
+    "price": 125,
+    "badge": "New Arrival",
+    "image": "/images/p-royal-blue.jpg",
+    "gallery": [
+      "/images/p-royal-blue.jpg",
+      "/images/p-royal-blue-2.jpg",
+      "/images/p-royal-blue-3.jpg"
+    ],
+    "details": [
+      {
+        "k": "Fabric",
+        "v": "Premium Embroidered Chiffon Shirt, Raw Silk Trouser, Organza Dupatta"
+      },
+      {
+        "k": "Detail",
+        "v": "Intricate zari & thread embroidery with delicate pearl/sequin embellishments"
+      },
+      {
+        "k": "Fit",
+        "v": "Regular relaxed traditional fit"
+      },
+      {
+        "k": "Delivery",
+        "v": "1–2 Days across UAE (Free delivery on orders over AED 200)"
+      }
+    ],
+    "order": 3,
+    "sales": 80
+  },
+  {
+    "slug": "rose-festive",
+    "name": "Rose Festive",
+    "label": "Sana Safinaz",
+    "line": "3-Piece Suits",
+    "subtitle": "Embroidered Lawn & Organza",
+    "category": "Formal Wear",
+    "seasons": [
+      "Spring",
+      "Summer"
+    ],
+    "tags": [
+      "lawn",
+      "festive",
+      "eid",
+      "ramadan",
+      "formal",
+      "stitched",
+      "unstitched"
+    ],
+    "price": 125,
+    "badge": "Best Seller",
+    "image": "/images/p-rose-festive.jpg",
+    "gallery": [
+      "/images/p-rose-festive.jpg"
+    ],
+    "details": [
+      {
+        "k": "Fabric",
+        "v": "Embroidered lawn shirt, cambric trouser, organza dupatta"
+      },
+      {
+        "k": "Detail",
+        "v": "Tonal thread embroidery with a finished neckline"
+      },
+      {
+        "k": "Fit",
+        "v": "Regular relaxed traditional fit"
+      },
+      {
+        "k": "Delivery",
+        "v": "1–2 Days across UAE (Free delivery on orders over AED 200)"
+      }
+    ],
+    "order": 2,
+    "sales": 120
+  },
+  {
+    "slug": "noir-embroidery",
+    "name": "Noir Embroidery",
+    "label": "Gul Ahmed",
+    "line": "2-Piece Suits",
+    "subtitle": "Embroidered Velvet & Silk",
+    "category": "Luxury Pret",
+    "seasons": [
+      "Winter",
+      "Autumn"
+    ],
+    "tags": [
+      "velvet",
+      "silk",
+      "wedding",
+      "formal",
+      "luxury pret",
+      "stitched",
+      "under aed 100"
+    ],
+    "price": 75,
+    "badge": "Best Seller",
+    "image": "/images/p-noir-embroidery.jpg",
+    "gallery": [
+      "/images/p-noir-embroidery.jpg"
+    ],
+    "details": [
+      {
+        "k": "Fabric",
+        "v": "Embroidered velvet shirt with raw silk trouser"
+      },
+      {
+        "k": "Detail",
+        "v": "Gold thread floral embroidery across the front panel"
+      },
+      {
+        "k": "Fit",
+        "v": "Regular relaxed traditional fit"
+      },
+      {
+        "k": "Delivery",
+        "v": "1–2 Days across UAE (Free delivery on orders over AED 200)"
+      }
+    ],
+    "order": 1,
+    "sales": 140
+  }
+]

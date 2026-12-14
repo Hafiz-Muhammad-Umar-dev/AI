@@ -1,0 +1,26 @@
+[
+  {
+    "id": "IMP-1042",
+    "createdAt": "2026-12-14T13:31:12.454Z",
+    "customer": {
+      "name": "Aisha Al Mansoori",
+      "phone": "+971501234567",
+      "email": "aisha@example.com",
+      "emirate": "Dubai",
+      "address": "Al Wasl Road, Villa 12",
+      "notes": "Please call on arrival"
+    },
+    "payment": "Cash on Delivery (COD)",
+    "items": [
+      {
+        "slug": "emerald-grace",
+        "size": "M",
+        "type": "Stitched",
+        "qty": 1
+      }
+    ],
+    "total": 75,
+    "discount": 0,
+    "status": "Pending"
+  }
+]
