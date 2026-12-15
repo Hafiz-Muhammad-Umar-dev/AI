@@ -652,7 +652,7 @@ export function Header() {
             className="im-drawer__brand"
             onClick={() => setMenuOpen(false)}
           >
-            <Logo />
+            <Logo hideText />
 
             <span className="im-drawer__tagline">
               ELEGANCE IN EVERY THREAD

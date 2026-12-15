@@ -30,8 +30,8 @@ export function Footer() {
           <Logo light />
           <p>Your trusted destination for premium Pakistani fashion in the UAE. Experience heritage, quality, and timeless style.</p>
           <div className="footer__social">
-            <a href="https://www.instagram.com/impression.uae" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><Icon name="insta" size={17} /></a>
-            <a href="https://www.tiktok.com/@impression.uae" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><Icon name="tiktok" size={17} /></a>
+            <a href="https://www.instagram.com/impression.fashion1?evlk=MTE0am95eHpidmtkcQ==" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><Icon name="insta" size={17} /></a>
+            <a href="tiktok.com/@impression.fashion" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><Icon name="tiktok" size={17} /></a>
             <a href={whatsappLink()} target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><WhatsAppIcon size={17} /></a>
           </div>
         </div>
