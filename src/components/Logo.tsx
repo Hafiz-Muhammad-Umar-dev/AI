@@ -1,11 +1,18 @@
 import Link from "next/link";
-import { TAGLINE } from "@/lib/config";
+import Image from "next/image";
 
 export function Logo({ light = false }: { light?: boolean }) {
   return (
     <Link href="/" className={`logo${light ? " logo--light" : ""}`} aria-label="IMPRESSION home">
-      <span className="logo__word">IMPRESSION</span>
-      <span className="logo__tag">{TAGLINE}</span>
+      <Image 
+        src="/images/logo.png" 
+        alt="IMPRESSION UAE" 
+        width={140} 
+        height={50} 
+        className="logo__img"
+        priority
+      />
+      <span className="logo__text">ImpressionFashio</span>
     </Link>
   );
 }

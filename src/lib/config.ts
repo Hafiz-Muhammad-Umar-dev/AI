@@ -1,5 +1,5 @@
 export const SITE_NAME = "";
-export const TAGLINE = "Elegance in Every Thread....";
+export const TAGLINE = "Elegance in Every Thread.";
 export const WHATSAPP_NUMBER = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER ?? "971562861355";
 export const CURRENCY = "AED";
 export const FREE_DELIVERY_THRESHOLD = 200;

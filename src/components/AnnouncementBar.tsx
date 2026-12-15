@@ -8,9 +8,9 @@ export function AnnouncementBar() {
 
   return (
     <div className="announce" role="note">
-      <span>Pakistani style, thoughtfully selected</span>
+      <span>Pakistani style thoughtfully selected</span>
       <span className="announce__dot" aria-hidden="true">•</span>
-      <span>UAE delivery — details confirmed at order</span>
+      <span>UAE delivery details confirmed at order</span>
     </div>
   );
 }
